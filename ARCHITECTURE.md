@@ -45,6 +45,10 @@ They are checked by `CharmGlowingJar.Tests/GameContractTests.cs`. The mod needs 
 
 Provided by CharmCore: the `Debug.DebugMode` setting (off by default) places the valuable on the floor at the start of each level and enables `Charm.LogDebug` output.
 
+## Held description
+
+`GlowingJarCharm.Description` returns `Domain/FireflyLightText.Describe`; CharmCore shows it while the valuable is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Known limits
 
 - Looked up by exact prefab name; a game update that renames the prefab needs a mod update.

@@ -10,6 +10,8 @@ Firefly Light: while the Glowing Jar is in your pocket, it flashes now and then 
 2. Nothing else to do. Every few seconds (8 by default, and the slot shows the wait), if there are valuables within 15 metres of you that the jar has not lit up in the last minute, a flash outlines them on your screen, even behind walls or around corners (nearest first, up to 12 at a time). Only you see it. If everything near you was already shown, nothing happens and the jar loses nothing.
 3. Take the valuable out of the pocket and the power stops.
 
+Not sure what it does? Hold the Glowing Jar and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Firefly Light:** valuables within 15 m (configurable) that are new to you flash with the same outline the game shows when you grab a valuable. It is only a visual aid for you: it does not reveal anything on the map, does not give scouting points and does not change what other players see. Valuables in a pocket (yours or a friend's) and valuables already extracted are skipped.
