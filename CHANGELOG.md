@@ -2,11 +2,9 @@
 
 ## [Unreleased]
 
-### Changed
-- The charm clears its memory of lit-up valuables when a level ends and does not keep references to valuables between scans.
-
 ### Added
-- Holding the Glowing Jar shows what it does at the bottom of the screen, with the settings the host chose.
-- Firefly Light: while the Glowing Jar is in the pocket, a flash (every `CooldownSeconds`, default 8, shown on the slot) highlights the valuables within `Radius` metres (default 15) that the charm did not light up in the last `RememberSeconds` (default 60). Only a flash that lights up something new wears the jar (3% by default) and starts the cooldown, so the jar does not drain while nothing new is around (the first design, a constant highlight with wear per second, emptied the jar in about 100 seconds and repeated the highlight on the same valuables).
-- Settings `Radius` (1 to 50) and `RememberSeconds` (0 to 600).
-- `Debug.DebugMode` (off by default): puts the Glowing Jar on the floor at the start of each level and writes detailed logs.
+- Firefly Light: with the Glowing Jar in your pocket, a flash now and then outlines the valuables around you that it has not shown you recently. Only you see it.
+- The jar wears down only when a flash shows you something new, and its inventory slot shows the wait until the next one.
+- Hold the Glowing Jar to read what it does.
+- Settings the host controls for everyone: how often it flashes (8 s), how far it reaches (15 m), how long a valuable counts as already seen (60 s) and how much the jar wears (3%).
+- `DebugMode` and `SpawnNow` to place a Glowing Jar in front of you for testing.

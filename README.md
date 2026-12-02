@@ -4,11 +4,17 @@ Firefly Light: while the Glowing Jar is in your pocket, it flashes now and then 
 
 > **Everyone in the lobby must install this mod, together with Pockets and CharmCore.** The power changes what your own character can do and its state shows on your inventory slot, so friends without the mods would see an empty slot and be unable to use the pocket.
 
+## Preview
+
+![Gameplay Preview](https://raw.githubusercontent.com/OsmarBriones/REPO-CharmGlowingJar/master/assets/preview.gif)
+
+*Recorded with a shorter wait and a longer range than the defaults.*
+
 ## How to Use
 
 1. Find the **Glowing Jar** valuable and store it in a free inventory slot with [Pockets](https://thunderstore.io/c/repo/p/OsmarBriones/Pockets/) (grab it, press the slot key).
 2. Nothing else to do. Every few seconds (8 by default, and the slot shows the wait), if there are valuables within 15 metres of you that the jar has not lit up in the last minute, a flash outlines them on your screen, even behind walls or around corners (nearest first, up to 12 at a time). Only you see it. If everything near you was already shown, nothing happens and the jar loses nothing.
-3. Take the valuable out of the pocket and the power stops.
+3. Take the Glowing Jar out of the pocket and the power stops.
 
 Not sure what it does? Hold the Glowing Jar and a short description appears at the bottom of the screen.
 
