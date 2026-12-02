@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.0] - 2026-12-02
 
 ### Added
 - Firefly Light: with the Glowing Jar in your pocket, a flash now and then outlines the valuables around you that it has not shown you recently. Only you see it.
